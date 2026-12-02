@@ -28,7 +28,7 @@ export const module7: Module = {
       analogy: {
         title: 'Real-world anchor: banks reorganize around where the money is',
         body: [
-          'The lines between groups move. On January 13, 2025, Goldman Sachs announced a **Capital Solutions Group** inside its Global Banking & Markets division, combining financing, origination and structuring work drawn from its Financing Group, financial sponsors coverage and parts of its markets business. Press coverage at the time described it as a push to grow the firm\'s private credit and financing business.',
+          'The lines between groups move. On January 13, 2025, Goldman Sachs announced a **Capital Solutions Group** inside its Global Banking & Markets division, combining financing, origination and structuring work drawn from its Financing Group, financial sponsors coverage and parts of its markets business. The firm\'s release framed it as part of a push to grow its business in private credit.',
           'You do not need to memorize any one bank\'s chart. You do need to know the product menu, and to check the target firm\'s own website and recent press releases before the interview, because structures change every year or two.',
         ],
       },
@@ -245,8 +245,8 @@ export const module7: Module = {
       analogy: {
         title: 'Dated context: what happened in 2025 and 2026 (verify before you cite)',
         body: [
-          'September 2025: subprime auto lender Tricolor filed for Chapter 7 liquidation on September 10, and auto parts maker First Brands filed for Chapter 11 about two weeks later, with allegations that collateral had been pledged more than once. Both had financing that touched private credit and asset-based lending, and the episode drove an extended debate about underwriting standards. Bloomberg and Cleary Gottlieb covered both.',
-          'Early 2026: per a CAIA Association summary (April 20, 2026) citing Bloomberg, CNBC and Moody\'s, redemption requests at non-traded BDCs (retail private credit vehicles) jumped, partly on fears that AI would disrupt software borrowers. Blue Owl capped withdrawals at 5% in two funds, and Moody\'s said perpetual non-traded BDCs had their first net outflow in Q1 2026 and moved its sector outlook to negative. A September 2026 AlixPartners note described software as roughly a fifth of public BDC portfolios.',
+          'September 2025: subprime auto lender Tricolor filed for Chapter 7 liquidation on September 10, and auto parts maker First Brands filed for Chapter 11 about two weeks later, with allegations that collateral had been pledged more than once. Both had financing that touched private credit and asset-based lending, and the episode drove an extended debate about underwriting standards. Cleary Gottlieb\'s February 2026 review of Tricolor covers both.',
+          'Early 2026: per a CAIA Association summary (April 20, 2026) citing Bloomberg, CNBC and Moody\'s, redemption requests at non-traded BDCs (retail private credit vehicles) jumped, partly on fears that AI would disrupt software borrowers. Blue Owl capped withdrawals at 5% in two funds (a Congressional Research Service note updated April 2, 2026 lists the same caps), and Moody\'s said perpetual non-traded BDCs had their first net outflow in Q1 2026 and moved its sector outlook to negative. A September 2026 AlixPartners note described software as roughly a fifth of public BDC portfolios.',
           'To stay current, read the private credit pieces in the WSJ and Bloomberg, PitchBook LCD and Moody\'s or Fitch default reports, and the latest quarterly results of the large listed BDCs and alternative managers. In an interview, state the date of whatever fact you use.',
         ],
       },
@@ -310,8 +310,8 @@ export const module7: Module = {
       analogy: {
         title: 'Dated context: LMEs in the data (as of early 2025 and 2026)',
         body: [
-          'S&P Global Ratings counts distressed exchanges as defaults (it rates them "SD", selective default). Its 2024 annual default study put distressed exchanges at about 59% of global corporate defaults that year, and a May 2025 report put them at 68% of defaults year to date through April 2025, the highest share since 2008.',
-          'The best-known uptier, Serta Simmons in 2020, was ruled a breach of the credit agreement by the Fifth Circuit on December 31, 2024: the court held that the private deal was not an "open market purchase" the documents allowed. Lenders now write tighter protections into new loans. To track the trend, read S&P and Moody\'s default reports and law firm restructuring updates (Ropes & Gray, Cleary, Kirkland publish regularly).',
+          'S&P Global Ratings counts distressed exchanges as defaults (it rates them "SD", selective default). Its May 2025 default update, as reported by Bloomberg Law, put distressed exchanges at 68% of defaults year to date through April 2025, the biggest share since 2008.',
+          'The best-known uptier, Serta Simmons in 2020, was ruled a breach of the credit agreement by the Fifth Circuit on December 31, 2024: the court held that the private deal was not an "open market purchase" the documents allowed. Lenders now write tighter protections into new loans. To track the trend, read S&P and Moody\'s default reports and law firm restructuring updates (Cleary Gottlieb and DLA Piper are two firms that publish them).',
         ],
       },
       terms: [
@@ -835,7 +835,7 @@ export const module7: Module = {
         { kind: 'qa', q: 'What is an LME?', a: 'Liability management exercise: out-of-court moves like uptiers, drop-downs and distressed exchanges using flexibility in debt documents.' },
         { kind: 'qa', q: 'Uptier?', a: 'Majority lenders amend the agreement to create priority debt and swap into it, subordinating the minority. Serta (2020) was ruled a breach by the Fifth Circuit on Dec 31, 2024.' },
         { kind: 'qa', q: 'Drop-down?', a: 'Move assets outside the collateral group and borrow against them. J.Crew (2016) is the classic case.' },
-        { kind: 'qa', q: 'Do rating agencies count exchanges as defaults?', a: 'Yes. S&P rates them SD. Per S&P, they were about 59% of global defaults in 2024 and 68% year to date through April 2025.' },
+        { kind: 'qa', q: 'Do rating agencies count exchanges as defaults?', a: 'Yes. S&P rates them SD. Per S&P data reported by Bloomberg Law (May 2025), they were 68% of defaults year to date through April 2025.' },
         { kind: 'qa', q: 'What is DIP financing and why will anyone lend?', a: 'A loan during Chapter 11 with superpriority and often priming liens, so it ranks ahead of existing debt.' },
         { kind: 'qa', q: 'What is a prepack?', a: 'Votes solicited before filing so the case moves quickly through court.' },
         { kind: 'qa', q: 'Who argues for low valuation in a plan?', a: 'Senior creditors (they get more of the equity). Juniors argue high so value reaches them.' },
@@ -862,12 +862,10 @@ export const module7: Module = {
     { name: 'CAIA Association: Private Credit Redemptions, Defaults, and Wrappers (Apr 20, 2026)', url: 'https://caia.org/blog/2026/04/20/private-credit-redemptions-defaults-and-wrappers-oh-my' },
     { name: 'AlixPartners: The enterprise software debt crisis (2026)', url: 'https://www.alixpartners.com/insights/102nzrv/the-enterprise-software-debt-crisis-what-cracks-in-private-credit-mean-for-the-i/' },
     { name: 'Cleary Gottlieb: Tricolor, The Road to Ruin (Feb 2026)', url: 'https://content.clearygottlieb.com/corporate/global-restructuring-insights/tricolor-the-road-to-ruin/' },
-    { name: 'Bloomberg: First Brands fallout exposes risks of lending private credit (Oct 2, 2025)', url: 'https://www.bloomberg.com/news/articles/2025-10-02/first-brands-fallout-exposes-risks-of-lending-private-credit' },
+    { name: 'Congressional Research Service: Private Credit Funds Redemption Restrictions (IN12674, updated Apr 2, 2026)', url: 'https://www.everycrsreport.com/reports/IN12674.html' },
     { name: 'Goldman Sachs press release: Creation of Capital Solutions Group (Jan 13, 2025)', url: 'https://www.goldmansachs.com/pressroom/press-releases/2025/creation-of-capital-solutions-group' },
-    { name: 'S&P Global Ratings: Default, Transition and Recovery (May 2025)', url: 'https://spglobal.com/ratings/en/research/articles/250514-default-transition-and-recovery-corporate-defaults-fall-below-long-term-average-13489413' },
-    { name: 'S&P Global Ratings: 2024 Annual Global Corporate Default and Rating Transition Study (Mar 27, 2025)', url: 'https://www.spglobal.com/ratings/en/research/articles/250327-default-transition-and-recovery-2024-annual-global-corporate-default-and-rating-transition-study-13452126' },
+    { name: 'Bloomberg Law: Corporate Defaults Fall Below Long-Term Average, S&P Global Says (May 15, 2025)', url: 'https://news.bloomberglaw.com/bankruptcy-law/corporate-defaults-fall-below-long-term-average-s-p-global-says' },
     { name: 'DLA Piper: Fifth Circuit rules Serta 2020 uptier violated pro rata covenant (Jan 14, 2025)', url: 'https://www.dlapiper.com/en-us/insights/publications/2025/01/fifth-circuit-rules-that-serta-2020-uptier-transaction-violated-pro-rata-distribution-covenant' },
-    { name: 'Ropes & Gray: Distressed Debt Legal Insights (Feb 2026)', url: 'https://www.ropesgray.com/en/insights/alerts/2026/02/distressed-debt-legal-insights' },
     { name: 'Mergers & Inquisitions: Capital Markets vs. Investment Banking', url: 'https://mergersandinquisitions.com/capital-markets-vs-investment-banking/' },
     { name: 'Mergers & Inquisitions: Debt Capital Markets', url: 'https://mergersandinquisitions.com/debt-capital-markets/' },
     { name: 'Wall Street Prep: Debt Capital Markets (DCM)', url: 'https://www.wallstreetprep.com/knowledge/debt-capital-markets-dcm/' },
