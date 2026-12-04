@@ -7,6 +7,8 @@ import { QuestionSet, type QItem } from './components/QuestionSet'
 import { Paragraphs } from './components/Rich'
 import { CheatSheetPage } from './components/CheatSheetPage'
 import { SandboxLab } from './components/SandboxLab'
+import { LibraryPage } from './components/LibraryPage'
+import { library } from './data/library'
 
 export default function App() {
   const route = useRoute()
@@ -16,6 +18,7 @@ export default function App() {
   if (route.page === 'home') content = <Home />
   else if (route.page === 'errors') content = <ErrorLog />
   else if (route.page === 'cheatsheet') content = <CheatSheetPage />
+  else if (route.page === 'library') content = <LibraryPage />
   else if (route.page === 'lab') content = <SandboxLab active={route.sandbox} />
   else {
     const mod = findModule(route.moduleId)
@@ -92,6 +95,15 @@ function Sidebar({ onNavigate }: { onNavigate: () => void }) {
       >
         <span>Sandbox Lab</span>
         <span className="mono text-xs text-emerald-300/70">6</span>
+      </a>
+      <a
+        href={href.library()}
+        className={`-mt-3 mb-4 flex items-center justify-between rounded-md px-2 py-1.5 ${
+          route.page === 'library' ? 'bg-zinc-800 text-zinc-50' : 'text-zinc-400 hover:bg-zinc-900 hover:text-zinc-200'
+        }`}
+      >
+        <span>Library</span>
+        <span className="mono text-xs text-violet-300/70">{library.reduce((n, s) => n + s.resources.length, 0)}</span>
       </a>
 
       <div className="space-y-4">
@@ -278,6 +290,30 @@ function ModulePage({ moduleId }: { moduleId: string }) {
         </div>
         <span className="text-sm text-sky-300">Drill</span>
       </a>
+      <GoDeeper moduleId={m.id} />
+    </div>
+  )
+}
+
+function GoDeeper({ moduleId }: { moduleId: string }) {
+  const picks = library.flatMap((s) => s.resources).filter((r) => r.topics.includes(moduleId)).slice(0, 6)
+  if (!picks.length) return null
+  return (
+    <div className="mt-10">
+      <div className="mb-3 flex items-baseline justify-between">
+        <h2 className="text-xs font-medium uppercase tracking-wider text-zinc-500">Go deeper: best outside resources</h2>
+        <a href={href.library()} className="text-xs text-violet-300 hover:text-violet-200">
+          Full library
+        </a>
+      </div>
+      <div className="grid gap-2 md:grid-cols-2">
+        {picks.map((r) => (
+          <a key={r.url + r.name} href={r.url} target="_blank" rel="noreferrer" className="rounded-lg border border-zinc-800 bg-zinc-900/30 px-4 py-3 hover:border-zinc-700">
+            <div className="text-sm font-medium text-zinc-100">{r.name}</div>
+            <div className="mt-0.5 line-clamp-2 text-xs leading-relaxed text-zinc-500">{r.why}</div>
+          </a>
+        ))}
+      </div>
     </div>
   )
 }
