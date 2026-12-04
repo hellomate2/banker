@@ -7,7 +7,8 @@ import { module5 } from './module5'
 import { module6 } from './module6'
 import { module7 } from './module7'
 import { module8 } from './module8'
+import { module9 } from './module9'
 
-export const modules: Module[] = [module1, module2, module3, module4, module5, module6, module7, module8]
+export const modules: Module[] = [module1, module2, module3, module4, module5, module6, module7, module8, module9]
 
 export const findModule = (id: string) => modules.find((m) => m.id === id)

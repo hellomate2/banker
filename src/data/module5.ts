@@ -842,6 +842,21 @@ export const module5: Module = {
       ],
     },
     {
+      title: 'From interview reports and prep guides',
+      items: [
+        { kind: 'rule', text: 'What candidates and prep sites report, swept in late 2026. Frequency notes reflect agreement across prep guides and candidate write-ups, not a count of interviews.' },
+        { kind: 'rule', text: 'Depth expected of a summer analyst: conceptual. Prep sites rank M&A below accounting and EV/valuation for entry-level candidates. The core asks are "why buy", "walk me through a merger model", the all-stock P/E rule, and one quick accretion/dilution calculation. Treat detailed PPA and 338(h)(10) questions as bonus material unless the group is M&A-heavy.' },
+        { kind: 'rule', text: 'The most repeated question is all-stock accretion/dilution with the P/E rule. The most repeated follow-up switches the mix: "now half of it is debt at 8%". Have the weighted-cost method ready so you do not restart from scratch.' },
+        { kind: 'qa', q: 'Reported first-round question: the deal is `$0.10` dilutive on `100m` pro forma shares, 20% tax. Break-even pre-tax synergies?', a: '`0.10 × 100m = $10m` of after-tax income needed. Gross up: `10 ÷ (1 − 20%) = $12.5m` pre-tax. Answering `$10m` is the classic miss.' },
+        { kind: 'qa', q: 'Reported Superday question: why would a seller pick a sponsor over a strategic?', a: 'The sponsor may pay more (cheap debt, an add-on to a platform). Even at a similar price: management keeps its jobs and can roll equity, the company stays intact, a competitor never sees the data room, and there is little antitrust risk, so closing is faster and more certain.' },
+        { kind: 'qa', q: 'Does a bigger buyer make a deal more or less accretive?', a: 'The sign stays the same; the size shrinks. The same target moves a large buyer\'s EPS less, so accretion or dilution is pulled toward zero.' },
+        { kind: 'qa', q: 'Does the financing mix change combined EV/EBITDA?', a: 'No. Combined EV is buyer EV plus the purchase EV, whatever the currency. Combined P/E does move with the mix because interest and new shares change net income and share count.' },
+        { kind: 'qa', q: 'Does an accretive deal create value?', a: 'Not necessarily. Accretion compares P/E multiples for one year; value depends on price paid versus standalone value plus synergies. A high-P/E buyer can overpay and still show accretion (see the hard question in Lesson 3).' },
+        { kind: 'rule', text: 'Often missed in pro forma EPS: amortization of newly written-up intangibles. Mention it every time you list deal adjustments.' },
+        { kind: 'rule', text: 'Superday format reported for elite boutiques: several short technical rounds with no calculator, sometimes a live case with a short deck. Practice the P/E arithmetic by hand.' },
+      ],
+    },
+    {
       title: 'Deal process, terms and regulation',
       items: [
         { kind: 'rule', text: 'Sell-side auction: prep (CIM, model, buyer list) → teaser and NDAs → CIM out → first-round IOIs (non-binding ranges) → management meetings, data room → final bids with merger agreement markup → sign → regulatory and shareholder approvals → close.' },
@@ -867,6 +882,9 @@ export const module5: Module = {
     { name: 'Breaking Into Wall Street: EPS accretion / dilution rules of thumb', url: 'https://breakingintowallstreet.com/kb/ma-and-merger-models/eps-accretion-dilution/' },
     { name: 'Breaking Into Wall Street: Merger model interview questions', url: 'https://breakingintowallstreet.com/kb/ma-and-merger-models/ma-interview-questions' },
     { name: 'Wall Street Prep: Merger model', url: 'https://www.wallstreetprep.com/knowledge/merger-model' },
+    { name: 'Mergers & Inquisitions: Investment banking interview questions and answers', url: 'https://mergersandinquisitions.com/investment-banking-interview-questions-and-answers/' },
+    { name: 'Aced: Moelis summer analyst interview guide (2026, candidate-reported questions)', url: 'https://www.aced.io/guides/moelis-investment-banking-summer-analyst-interview' },
+    { name: 'Wall Street Prep: How to prepare for a Superday (updated Jan 2024)', url: 'https://www.wallstreetprep.com/knowledge/superday/' },
     { name: 'The Tax Adviser: Sec. 338(h)(10) elections in business acquisitions', url: 'https://www.thetaxadviser.com/issues/2026/sep/sec-338h10-elections-in-business-acquisitions/' },
     { name: 'The Tax Adviser: Comparing stock and asset sales of S corporations', url: 'https://www.thetaxadviser.com/issues/2021/aug/comparing-stock-asset-sales-s-corporations/' },
     { name: 'The Tax Adviser: Sec. 336(e) elections for S corporation targets', url: 'https://www.thetaxadviser.com/issues/2018/may/sec-336e-elections-s-corp-targets/' },

@@ -114,3 +114,26 @@ export interface Module {
   /** Where the content was researched from (shown on the cheat sheet page). */
   sources?: { name: string; url?: string }[]
 }
+
+// ---------------------------------------------------------------- Library
+// Curated external resources, shown on the Library page.
+export type ResourceKind = 'guide' | 'book' | 'course' | 'tool' | 'data' | 'forum' | 'video' | 'news' | 'podcast' | 'filing'
+
+export interface Resource {
+  name: string
+  url: string
+  kind: ResourceKind
+  cost: 'free' | 'paid' | 'freemium'
+  /** Why it is worth your time, in one or two sentences (own words). */
+  why: string
+  /** Optional: the specific page, chapter or section to start with. */
+  startWith?: string
+  /** Module ids this maps to, e.g. ['accounting', 'dcf'], or 'recruiting'. */
+  topics: string[]
+}
+
+export interface ResourceSection {
+  title: string
+  blurb: string
+  resources: Resource[]
+}

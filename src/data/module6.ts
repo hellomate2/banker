@@ -848,6 +848,21 @@ export const module6: Module = {
       ],
     },
     {
+      title: 'From interview reports and prep guides',
+      items: [
+        { kind: 'rule', text: 'What candidates and prep sites report, swept in late 2026. Frequency notes reflect agreement across prep guides and candidate write-ups, not a count of interviews.' },
+        { kind: 'rule', text: 'How often for a summer analyst: prep sites describe LBO questions at banking Superdays as less common and mostly conceptual ("walk me through an LBO", "what makes a good candidate", "why does leverage raise returns"). Full LBO models are for lateral and PE interviews. Some banks are known for a paper LBO round anyway, so prepare one.' },
+        { kind: 'rule', text: 'How a paper LBO is run: pen and paper, no Excel, usually no calculator. Reported time limits range from about 5 to 30 minutes. The interviewer reads out EBITDA, entry and exit multiples, leverage, rate, growth, D&A and CapEx, tax, and the hold period, sometimes with a target IRR to solve backward from.' },
+        { kind: 'rule', text: 'Common simplifications to confirm out loud: no fees, cash-free and debt-free, all free cash flow repays debt, interest on the opening balance. If no hold period is given, ask whether to assume 5 years.' },
+        { kind: 'rule', text: 'Write the numbers in a column as you go and narrate each step. Interviewers grade the structure and the sanity check as much as the final IRR.' },
+        { kind: 'qa', q: 'Reported first-round question: does adding leverage always raise IRR?', a: 'No. Only while the business earns more than the after-tax cost of debt and the company can carry it. Past that point interest eats the cash flow, coverage breaks, the 163(j) cap kicks in, and a small miss can wipe out the equity.' },
+        { kind: 'qa', q: 'Commonly asked: what EBITDA growth do you need for a 20% IRR?', a: 'Back-solve: 20% over 5 years ≈ `2.5x`, so exit equity = `2.5 ×` entry equity; add exit debt for the exit EV; divide by the exit multiple for exit EBITDA; compare with today.' },
+        { kind: 'qa', q: 'Commonly asked: exit multiple drops by one turn. Effect?', a: 'Exit equity falls by `1 × exit EBITDA`. Then rerun MOIC and IRR from the anchors (classic deal: `2.45x` falls to `2.15x`, about 16 to 17%).' },
+        { kind: 'qa', q: 'Dividend recap follow-up?', a: 'IRR usually up, MOIC flat or slightly down, risk up. A recap cannot rescue a weak deal: it only moves cash earlier.' },
+        { kind: 'rule', text: 'IRR anchors are the same everywhere you look: `2x / 2.5x / 3x` over five years ≈ `15% / 20% / 25%`. Memorize them before anything else in this module.' },
+      ],
+    },
+    {
       title: 'Market context (dated, hedged)',
       items: [
         { kind: 'rule', text: 'Private credit vs. syndicated loans: direct lenders hold the loan themselves (often unitranche), close faster and more privately, and charge more. A Federal Reserve note (Aug 2026) put the median 2025 spread at about `S + 500` for private credit vs. about `S + 400` for syndicated loans, with private credit borrowers much smaller.' },
@@ -899,6 +914,10 @@ export const module6: Module = {
     { name: 'Wall Street Prep: Paper LBO', url: 'https://www.wallstreetprep.com/knowledge/paper-lbo' },
     { name: 'Wall Street Prep: Ultimate Guide to Debt and Leveraged Finance', url: 'https://www.wallstreetprep.com/knowledge/ultimate-guide-to-debt-leveraged-finance/' },
     { name: 'Corporate Finance Institute: Paper LBO', url: 'https://corporatefinanceinstitute.com/resources/career/paper-lbo' },
+    { name: 'Mergers & Inquisitions: Investment banking interview questions and answers', url: 'https://mergersandinquisitions.com/investment-banking-interview-questions-and-answers/' },
+    { name: 'Mergers & Inquisitions: The investment banking Superday', url: 'https://mergersandinquisitions.com/superday' },
+    { name: 'Wall Street Prep: How to prepare for a Superday (updated Jan 2024)', url: 'https://www.wallstreetprep.com/knowledge/superday/' },
+    { name: 'Aced: Moelis summer analyst interview guide (2026, candidate-reported questions)', url: 'https://www.aced.io/guides/moelis-investment-banking-summer-analyst-interview' },
     { name: 'Macabacus: Capital Structure of an LBO', url: 'https://macabacus.com/valuation/lbo' },
     { name: 'Rosenbaum & Pearl, Investment Banking: Valuation, LBOs, M&A and IPOs (LBO chapters)' },
     { name: 'IRS: Changes to the limitation on the deduction for business interest expense (One Big Beautiful Bill)', url: 'https://www.irs.gov/node/153731' },

@@ -768,6 +768,7 @@ export const module2: Module = {
             ['Buy PP&E with cash', 'No change', 'Up'],
             ['Buy PP&E with debt', 'No change', 'Up'],
             ['Issue preferred, buy PP&E', 'No change', 'Up'],
+            ['Issue preferred, buy financial investments', 'No change', 'No change (preferred +, investments −)'],
             ['Raise debt to pay a dividend', 'Down', 'No change'],
             ['Acquire a company with cash', 'No change', 'Up by target EV'],
             ['Acquire a company with stock', 'Up by stock issued', 'Up by target EV'],
@@ -810,6 +811,21 @@ export const module2: Module = {
       ],
     },
     {
+      title: 'From interview reports and prep guides',
+      items: [
+        { kind: 'rule', text: 'What candidates and prep sites report, swept in late 2026. Frequency notes reflect agreement across prep guides and candidate write-ups, not a count of interviews.' },
+        { kind: 'rule', text: 'EV vs. equity value is the most consistently reported technical topic for first rounds, alongside accounting and valuation. Expect the definition, the bridge, and at least one "why is this item in it" follow-up.' },
+        { kind: 'rule', text: 'The category that trips people most is the event question: "the company does X, what happens to equity value and EV?" Two rules sort nearly all of them: cash is non-operating, and EV moves only when net operating assets move. Say both rules out loud, then apply them.' },
+        { kind: 'rule', text: 'Interviewers chain events: issue stock, then use the cash for a factory, then for an acquisition. Re-run the two rules at each step instead of reasoning from the previous answer.' },
+        { kind: 'qa', q: 'Reported first-round question: how does NCI flow through the three statements?', a: 'Say Parent owns 80% of a Sub earning `$50`. IS: consolidated net income includes all `$50`; a line below it takes out the `$10` attributable to NCI to reach net income to Parent. BS: NCI sits in equity and grows by `$10` less any dividends paid to the outside owners. CFS (US GAAP): starts from consolidated net income, so the `$10` is already in; dividends paid to the minority show up in financing.' },
+        { kind: 'qa', q: 'And an equity-method stake?', a: 'Own 25% of an associate earning `$40`. IS: `$10` of equity income, below operating income (so not in EBITDA). CFS: subtract the `$10` as non-cash, add back cash dividends received, say `$4`. BS: the investment rises `10 − 4 = $6`. That is why the stake is subtracted in the bridge: its value is in market cap but its earnings are not in EBITDA.' },
+        { kind: 'qa', q: 'Going backward from an implied EV to a share price: which signs?', a: 'Subtract debt, preferred and NCI; add cash and investments; divide by **diluted** shares. Implied EV `1,200`, debt `300`, cash `100` gives equity `1,000`. Flipping the signs gives `1,400`, a 40% overstatement. Some study notes get this step backwards by reusing the forward-bridge signs, so check the direction every time.' },
+        { kind: 'qa', q: 'Issue `$100` of preferred to buy `$100` of bonds or real estate held as investments. EV?', a: 'Unchanged. Preferred (added) rises `100` and non-operating investments (subtracted) rise `100`. Compare with buying a factory, where EV rises. Also note preferred dividends are not tax-deductible, unlike interest.' },
+        { kind: 'qa', q: 'Negative EV follow-up: "so cash exceeds market cap plus debt?"', a: 'Yes mechanically, but say what it means: the market values the operating business below zero (expected cash burn), or doubts the cash is really available. Give a type, such as a cash-rich biotech with failed trials.' },
+        { kind: 'qa', q: 'Is NCI usually big?', a: 'Often small, and some practitioners skip it when immaterial. Interviewers still want the consistency logic: if 100% of the sub\'s EBITDA is in the denominator, the outside stake belongs in the numerator.' },
+      ],
+    },
+    {
       title: 'Rapid-fire Q&A',
       items: [
         { kind: 'qa', q: 'EV vs. equity value in one line?', a: 'EV is the operating business to all investors, net of cash; equity value is the common shareholders\' slice.' },
@@ -840,5 +856,9 @@ export const module2: Module = {
     { name: 'Corporate Finance Institute: Minority interest in enterprise value', url: 'https://corporatefinanceinstitute.com/resources/knowledge/finance/minority-interest' },
     { name: 'Aswath Damodaran (NYU Stern): What debt should you subtract?', url: 'https://pages.stern.nyu.edu/%7eadamodar/New_Home_Page/valquestions/debttosubtract.htm' },
     { name: 'EisnerAmper: ASC 842 and equity valuation', url: 'https://www.eisneramper.com/insights/litigation-services/asc-842-equity-valuation-impact-0326/' },
+    { name: 'Mergers & Inquisitions: Investment banking interview questions and answers', url: 'https://mergersandinquisitions.com/investment-banking-interview-questions-and-answers/' },
+    { name: 'Aced: Moelis summer analyst interview guide (2026, candidate-reported questions)', url: 'https://www.aced.io/guides/moelis-investment-banking-summer-analyst-interview' },
+    { name: 'Breaking Into Wall Street, Financial Modeling Fundamentals: Accounting guide (study material)' },
+    { name: '"Valuation & Financial Modeling" lecture slides: DCF to share price (course study material)' },
   ],
 }
