@@ -1,6 +1,6 @@
 # Banker
 
-Investment banking technicals from zero to Superday. Nine modules, 55 lessons, 144 interview questions, six live sandboxes, a printable cheat sheet with nearly 1,000 items, and a library of 100 vetted outside resources. Live at https://hellomate2.github.io/banker/. Everything runs in the browser and progress is saved to localStorage.
+Investment banking technicals from zero to Superday. Nine modules, 55 lessons, 144 interview questions, six live sandboxes, a printable cheat sheet with nearly 1,000 items, and a library of 158 vetted outside resources. Live at https://hellomate2.github.io/banker/. Everything runs in the browser and progress is saved to localStorage.
 
 ## Use it
 
