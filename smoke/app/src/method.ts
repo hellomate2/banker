@@ -1,0 +1,19 @@
+import { D, pc } from './core'
+/** The "How it works" dialog: what the score is, how well it did, what it can't do. */
+/** From a separate run on the same reports: 17 signals from filing dates, 8-K events, assets and float. */
+const EVENTS = 0.733
+export function method(dlg: HTMLDialogElement) {
+  const E = D.eval, A = E['test 2018+'], N = E['test 2018+ no prior restaters'], P = E.pitch_range, dec: number[] = E.deciles, mx = Math.max(...dec), f1 = (v: number) => pc(v, 1)
+  const row = (n: string, a: string | number, b: string) => `<tr><td>${n}</td><td>${a}</td><td>${b}</td></tr>`
+  dlg.innerHTML = `<button class="x">Close</button><h2 id="dlg-h">Does smoke predict fire?</h2>
+<p>Somewhat. ${A.n.toLocaleString()} annual reports were filed from 2018 to 2024, and ${f1(A.base)} were followed by a fire within two years. In the smokiest tenth it was ${f1(dec[9])}.</p>
+<svg viewBox="0 0 640 210" role="img" aria-label="Fire rate from least to most smoke">${dec.map((v, k) => `<rect x="${k * 64 + 6}" width="52" y="${170 - (v / mx) * 140}" height="${(v / mx) * 140}" fill="${k === 9 ? '#ff5a1f' : '#46535f'}"/><text x="${k * 64 + 32}" y="${162 - (v / mx) * 140}" text-anchor="middle" style="fill:#eef1f4">${f1(v)}</text>`).join('')}<text x="6" y="194">Least smoke</text><text x="634" y="194" text-anchor="end">Most smoke</text></svg>
+<table><tr><th>How companies are ranked</th><th>AUC</th><th>Fires caught by top 10%</th></tr>${row('This model', `${A.lr.auc} (95% range ${A.lr.auc_ci.join(' to ')})`, pc(A.lr.cap10))}${row('This model, first-time restaters only', N.lr.auc, pc(N.lr.cap10))}${row('Beneish M-score, the classic formula', A.ms.auc, pc(A.ms.cap10))}${row('Smallest companies first', A.sz.auc, pc(A.sz.cap10))}</table>
+<p>AUC is the chance that a company that burned was ranked above one that didn't. A coin flip gets 0.5.</p>
+<h3>Where it is weak</h3><p>Late filings, executive changes, past restatements and company size do most of the work. A version that ignores the income statement and balance sheet, apart from total assets, scores ${EVENTS}, about the same as the full model. The accounting signals explain a score better than they improve it.</p><p>Much of the skill is company size, because small companies restate more often. Among companies of similar size the AUC is ${E.within_size_auc}. Among companies with $1B to $50B in float it is ${P.auc} (95% range ${P.auc_ci.join(' to ')}): ${P.fires_flagged} of the ${P.n_flagged} reports it flagged there were followed by a fire.</p>
+<p>It has not seen stock prices, short interest, lawsuits, related-party deals or the text of any filing. Nobody has tested whether shorting smoky stocks makes money. Restatements run from technical fixes to fraud, and a score says nothing about intent.</p>
+<h3>How the score is made</h3><p>A model reads ${D.feats.length} signals from each company's reported numbers and filing history. It compares them with companies that later filed an 8-K under Item 4.02, the notice that past financials should no longer be relied on. That notice is the fire.</p>
+<p>Every score uses only outcomes already known on January 1 of that year. Companies that went bankrupt or were bought are still in the data. Nearly all figures are the ones printed in the original filing. About 2% of the tested reports use the latest version on record instead, which can include corrections.</p>
+<p class="fine">Data: SEC EDGAR company facts, frames and submissions, pulled ${D.asof}. Companies need at least $50M in assets, revenue and a 10-K. Blank-check companies are left out. Many 2021 fires came from one SEC statement about warrant accounting. Educational project, not investment advice.</p>`
+  dlg.querySelector<HTMLElement>('.x')!.onclick = () => dlg.close(); dlg.onclick = (e) => { if (e.target === dlg) dlg.close() }
+}
