@@ -1,5 +1,7 @@
 # Smoke
 
+**[Play it here](https://hellomate2.github.io/smoke/)**
+
 A forensic scanner for US public companies, drawn as a city at night. Buildings smoke when a company's SEC filings resemble the ones that came before past restatements. Fire means the company told investors, in an 8-K under Item 4.02, that its past financials can't be relied on.
 
 There are three ways in. Short seller is a game with real annual reports and the names blacked out. Case files walks through six companies that had to pull their numbers. Explore searches the whole city by company and month.
